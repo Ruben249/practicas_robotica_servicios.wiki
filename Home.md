@@ -1,4 +1,4 @@
-Hi. My name is Ruben Bautista Barajas, A robotic software engineering student at the URJC.
+Hi. My name is Ruben Bautista Barajas, a robotic software engineering student at the URJC.
 
 Welcome to the practicas_robotica_servicios wiki!
 
